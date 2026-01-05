@@ -16,6 +16,8 @@ The goal is to understand listing patterns, pricing trends, customer behavior, a
 ---
 
 ## 📂 Dataset
+📌 **Note: Due to the large size of the raw dataset, the CSV file could not be uploaded to this repository.**
+
 The dataset contains Airbnb listings with information such as:
 - Location & neighbourhood  
 - Room type  
